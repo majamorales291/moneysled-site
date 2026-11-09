@@ -189,7 +189,7 @@
     <h1>Privacy Policy</h1>
     <p class="dek">What MoneySled collects, why, where it is stored, and how to get rid of it.</p>
     <p class="meta">
-      Last updated: 20 October 2026<br>
+      Last updated: 9 November 2026<br>
       Operated by: Maja Petrovic, Pennsylvania, United States<br>
       Contact: <a href="mailto:support@moneysled.com">support@moneysled.com</a>
     </p>
@@ -276,13 +276,15 @@
     <li>The file is uploaded over an encrypted connection to the MoneySled server.</li>
     <li>It is passed to a machine-learning model that reads the text and returns structured data: store, date,
       items, prices and totals.</li>
+    <li>If that reading comes back incomplete — the items do not add up to the printed total — the same file is
+      passed to a second model for another reading, and the better of the two is kept.</li>
     <li>The structured data is saved to your account.</li>
     <li><strong>The file is then deleted from the server.</strong> It is not archived, not backed up and not
       retained for training.</li>
   </ul>
 
   <p>Receipt images and files are never used to train or fine-tune any machine-learning model, and the model
-  provider is not permitted to retain them for that purpose.</p>
+  providers are not permitted to retain them for that purpose.</p>
 
   <p>Photographs you attach to a <em>warranty</em> record are treated differently, because the point of them is to
   keep the receipt or document for the length of the warranty. Those are stored in a private storage bucket,
@@ -338,6 +340,7 @@
       <tr><td>Supabase</td><td>Database and file storage</td><td>Your account record, receipts, items, warranties, budgets and warranty photographs</td></tr>
       <tr><td>Render</td><td>Application hosting</td><td>Runs the MoneySled server; processes requests in transit</td></tr>
       <tr><td>Modal</td><td>Machine-learning inference</td><td>Receives a receipt image, returns the text read from it; the image is not retained</td></tr>
+      <tr><td>Anthropic</td><td>Machine-learning inference</td><td>Receives a receipt image when the first reading is incomplete, returns the text read from it; the image is not retained</td></tr>
       <tr><td>Resend</td><td>Transactional email</td><td>Your email address, to deliver account email such as password resets</td></tr>
       <tr><td>Apple, Google</td><td>App distribution and payments</td><td>Purchase and subscription handling. MoneySled never receives your card details.</td></tr>
     </tbody>
@@ -453,7 +456,7 @@
 
   <footer>
     <p>MoneySled &middot; Pennsylvania, United States</p>
-    <p>Last updated 20 October 2026</p>
+    <p>Last updated 9 November 2026</p>
   </footer>
 
 </div>
