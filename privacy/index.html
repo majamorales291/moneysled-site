@@ -189,7 +189,7 @@
     <h1>Privacy Policy</h1>
     <p class="dek">What MoneySled collects, why, where it is stored, and how to get rid of it.</p>
     <p class="meta">
-      Last updated: 9 November 2026<br>
+      Last updated: 1 January 2027<br>
       Operated by: Maja Petrovic, Pennsylvania, United States<br>
       Contact: <a href="mailto:support@moneysled.com">support@moneysled.com</a>
     </p>
@@ -247,6 +247,10 @@
         <td>Budgets, categories, shopping lists and favourite stores</td>
         <td>Features you choose to use. Entirely optional.</td>
       </tr>
+      <tr>
+        <td>Subscription status</td>
+        <td>Whether you have an active subscription, which one, and when it renews or expires. Used to unlock paid features. We never receive or store your card details — payment is handled entirely by Apple or Google.</td>
+      </tr>
     </tbody>
   </table>
   </div>
@@ -264,8 +268,9 @@
   <p>The item you search for is sent to the shops being checked so they can return prices. It is not stored
   anywhere afterwards.</p>
 
-  <p>MoneySled contains no advertising, no advertising identifiers and no third-party analytics or tracking
-  software. Nothing described here is shared with anyone, used to profile you, or used for marketing.</p>
+  <p>MoneySled contains no advertising and no advertising identifiers. The only analytics are the subscription
+  and revenue figures described in section 6, which carry no link to your receipts and identify you only by your
+  account id. Nothing described here is shared with anyone, used to profile you, or used for marketing.</p>
 
   <h2><span class="num">3</span>How receipt images and files are handled</h2>
 
@@ -342,10 +347,15 @@
       <tr><td>Modal</td><td>Machine-learning inference</td><td>Receives a receipt image, returns the text read from it; the image is not retained</td></tr>
       <tr><td>Anthropic</td><td>Machine-learning inference</td><td>Receives a receipt image when the first reading is incomplete or the main reader is unavailable, returns the text read from it; the image is not retained</td></tr>
       <tr><td>Resend</td><td>Transactional email</td><td>Your email address, to deliver account email such as password resets</td></tr>
+      <tr><td>RevenueCat</td><td>Subscription management</td><td>Your MoneySled account id, which subscription you bought, when it was bought and when it renews or expires, and your app version and device type. Not your name, your email address or anything from your receipts.</td></tr>
       <tr><td>Apple, Google</td><td>App distribution and payments</td><td>Purchase and subscription handling. MoneySled never receives your card details.</td></tr>
     </tbody>
   </table>
   </div>
+
+  <p>RevenueCat identifies you by the account id MoneySled generates — a random identifier — and not by your
+  email address. Its only purpose is to tell the app whether your subscription is currently active, so that paid
+  features work on every device you sign in on.</p>
 
   <p>Price comparison may fetch publicly listed prices from retailer websites. That lookup sends the item name
   being searched; it does not send your identity, your account details or anything else from your receipts.</p>
@@ -393,6 +403,7 @@
       <tr><td>Anonymous per-shop click counts</td><td>Indefinitely. Not linked to you (see section 5).</td></tr>
       <tr><td>Account, receipts, items, warranties, budgets</td><td>Until you delete them, or you delete your account.</td></tr>
       <tr><td>Warranty photographs</td><td>Until you delete the warranty or your account.</td></tr>
+      <tr><td>Subscription records</td><td>Until you delete your account. Apple and Google keep their own purchase records under their own policies.</td></tr>
       <tr><td>Anonymous price records</td><td>Indefinitely. Not linked to you (see section 5).</td></tr>
       <tr><td>Server logs</td><td>A short rolling window, as retained by the hosting provider.</td></tr>
     </tbody>
@@ -456,7 +467,7 @@
 
   <footer>
     <p>MoneySled &middot; Pennsylvania, United States</p>
-    <p>Last updated 9 November 2026</p>
+    <p>Last updated 1 January 2027</p>
   </footer>
 
 </div>
